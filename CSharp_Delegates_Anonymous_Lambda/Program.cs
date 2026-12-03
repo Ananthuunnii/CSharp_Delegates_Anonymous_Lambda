@@ -1,5 +1,5 @@
 ﻿using System;
-namespace CSharp_Delegates_Anonymous_Lambda
+namespace CSharp_Main
 {
     class Program
     {
