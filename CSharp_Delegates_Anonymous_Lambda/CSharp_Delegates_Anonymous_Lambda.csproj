@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>CSharp_Delegates.Program</StartupObject>
+    <StartupObject>CSharp_LambdaWithReturnType.LambdaWithReturnType</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,7 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AnonymousWithReturnType.cs" />
+    <Compile Include="AnonymousToLambda.cs" />
+    <Compile Include="Anonymous_Method.cs" />
     <Compile Include="Delegates.cs" />
+    <Compile Include="LambdaWithFuncDelegates.cs" />
+    <Compile Include="LambdaWithReturnType.cs" />
     <Compile Include="Multiple_Delegates_withReturn.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
