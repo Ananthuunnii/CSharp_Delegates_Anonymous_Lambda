@@ -7,7 +7,7 @@ namespace LambdaWithFuncDelegates
      * have multiple inputs and return a single value and return with Tresult
      it used for calculation and convertions , data processing */
 
-    delegate string OrderPreperation(string orderdetails);
+    //delegate string OrderPreperation(string orderdetails);
     class Program
     {
         static void Main()
@@ -38,6 +38,31 @@ namespace LambdaWithFuncDelegates
             };
             decimal totalfine = FinePerDay(5, 12.5m);
             Console.WriteLine($"totalfine {totalfine}");
+
+            // Func Delegate - 3
+            Func<int, string> EmployDetails = (int empid)=>
+            {
+                return $"Employ id is {empid}";
+            };
+            string empmessage = EmployDetails(1209);
+            Console.WriteLine(empmessage);
+
+            // Func Delegate - 3
+            Func<int, int, int> add = (int a, int b) =>
+            {
+                return a + b;
+            };
+            int sum = add(45, 45);
+            Console.WriteLine($"sum : {sum}");
+
+
+            Func<string> orderItem = () =>
+            {
+                return " the order item is Pizza";
+            };
+            string orderthing = orderItem();
+            Console.WriteLine(orderthing);
+
 
 
 
